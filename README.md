@@ -1,4 +1,4 @@
-# assignment_2 (Craps Dice Game)
+# Assignment_2 (Craps Dice Game)
 
 Command-line version of the casino game Craps, made in Python.
 
